@@ -12,6 +12,9 @@ if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
 shutil.copytree(ROOT/'assets',OUT/'assets')
 (OUT/'.nojekyll').touch()
+# Preserve public search-engine ownership verification files across builds.
+for verification_file in (ROOT/'verification').glob('google*.html'):
+    shutil.copy2(verification_file, OUT/verification_file.name)
 E=lambda x: html.escape(str(x),quote=True)
 def url(path=''): return BASE+'/'+path
 def a(link,label,cls=''): return f'<a href="{E(link)}"'+(f' class="{cls}"' if cls else '')+f'>{E(label)}</a>'
