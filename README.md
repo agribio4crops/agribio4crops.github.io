@@ -2,7 +2,7 @@
 
 Academic website of Assoc. Prof. Dr. Tan Boon Chin, Universiti Malaya.
 
-Website: https://robbiebc1981.github.io/
+Website: https://agribio4crops.github.io/
 
 ## Maintenance with Codex
 
@@ -23,7 +23,7 @@ Suggested Codex prompts:
 - Add the attached research photo with its caption and credit, without changing other content.
 - Update the team with the following approved information and create a preview.
 
-For Search Console, use the exact HTTPS URL-prefix property. Google’s public HTML ownership verification file is maintained under `verification/` and copied to the website root by the build. Keep that file in place to preserve Search Console ownership. Sitemap: https://robbiebc1981.github.io/sitemap.xml .
+For Search Console, use the exact HTTPS URL-prefix property. Google’s public HTML ownership verification file is maintained under `verification/` and copied to the website root by the build. Keep that file in place to preserve Search Console ownership. Sitemap: https://agribio4crops.github.io/sitemap.xml .
 
 ## Content and source verification
 
