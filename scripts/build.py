@@ -4,6 +4,7 @@ import json, html, pathlib, shutil, os, re, sys, base64, mimetypes
 from xml.sax.saxutils import escape as xesc
 from urllib.parse import urlparse
 from datetime import datetime
+import hashlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 D = json.loads((ROOT/'content/site.json').read_text())
 BASE = os.environ.get('SITE_URL',D['base_url']).rstrip('/')
@@ -12,6 +13,10 @@ OUT=ROOT/'docs'
 if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
 shutil.copytree(ROOT/'assets',OUT/'assets')
+# Fingerprinted stylesheet avoids stale CDN/browser copies on updated pages.
+STYLE_HASH=hashlib.sha256((ROOT/'assets/style.css').read_bytes()).hexdigest()[:12]
+STYLE_VERSIONED=f'style-{STYLE_HASH}.css'
+shutil.copy2(ROOT/'assets/style.css',OUT/'assets'/STYLE_VERSIONED)
 (OUT/'.nojekyll').touch()
 # Preserve public search-engine ownership verification files across builds.
 for verification_file in (ROOT/'verification').glob('google*.html'):
@@ -186,7 +191,8 @@ def shell(path,title,desc,body,extra,preview=False):
     if D.get('social_image'):
         meta+=f'<meta property="og:image" content="{E(url(D["social_image"]))}"><meta name="twitter:image" content="{E(url(D["social_image"]))}">'
     if D.get('google_verification'): meta+=f'<meta name="google-site-verification" content="{E(D["google_verification"])}">'
-    return f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>{meta}<link rel="stylesheet" href="{rel}assets/style.css"><link rel="icon" type="image/svg+xml" href="{rel}assets/favicon.svg"><script src="{rel}assets/site.js" defer></script></head><body>{header(path)}<main id="main">{body}</main>{footer(path)}</body></html>'
+    css_name=STYLE_VERSIONED if path in ('people/','insights/') else 'style.css'
+    return f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>{meta}<link rel="stylesheet" href="{rel}assets/{css_name}"><link rel="icon" type="image/svg+xml" href="{rel}assets/favicon.svg"><script src="{rel}assets/site.js" defer></script></head><body>{header(path)}<main id="main">{body}</main>{footer(path)}</body></html>'
 for path,(title,desc,body,extra) in PAGES.items():
     f=OUT/path/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(shell(path,title,desc,body,extra),encoding='utf-8')
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{xesc(url(path))}</loc></url>\n' for path in PAGES)+'</urlset>\n')
