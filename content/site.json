@@ -1609,6 +1609,376 @@
       "detail": "Discussing opportunities for research and industry partnerships.",
       "source": "https://cebar.um.edu.my/2026-activities",
       "homepage": false
+    },
+    {
+      "src": "assets/hast-visit-2026.webp",
+      "w": 2048,
+      "h": 1536,
+      "alt": "Group photograph at CEBAR during the Hainan Association for Science and Technology delegation visit",
+      "caption": "Welcoming the Hainan Association for Science and Technology, China",
+      "date": "29 September 2026",
+      "detail": "Exploring opportunities for scientific exchange, STEM education and international research partnerships.",
+      "credit": "Photo supplied by Dr Tan Boon Chin",
+      "source": "https://cebar.um.edu.my/2026-activities",
+      "homepage": false
+    },
+    {
+      "src": "assets/agroz-edufarm-2026.webp",
+      "w": 1536,
+      "h": 2048,
+      "alt": "CEBAR team at Agroz EduFarm with its vertical-farming display",
+      "caption": "Industry visit to Agroz EduFarm",
+      "date": "30 September 2026",
+      "detail": "Exploring hydroponics, indoor vertical farming and controlled-environment agriculture for sustainable urban food production.",
+      "credit": "Photo supplied by Dr Tan Boon Chin",
+      "source": "https://cebar.um.edu.my/2026-activities",
+      "homepage": false
+    },
+    {
+      "src": "assets/um-innovation-summit-2026-1.webp",
+      "w": 2048,
+      "h": 1536,
+      "alt": "CEBAR team at its exhibition stand at the Universiti Malaya Innovation Economy Summit",
+      "caption": "Universiti Malaya Innovation Economy Summit 2026",
+      "date": "4 November 2026",
+      "detail": "Connecting university research innovations with industry and potential real-world applications at the Sheraton Petaling Jaya Hotel.",
+      "credit": "Photo supplied by Dr Tan Boon Chin",
+      "source": "https://cebar.um.edu.my/2026-activities",
+      "homepage": false,
+      "additional_photos": [
+        {
+          "src": "assets/um-innovation-summit-2026-2.webp",
+          "w": 2048,
+          "h": 1536,
+          "alt": "Group photograph with participants at the Universiti Malaya Innovation Economy Summit 2026"
+        }
+      ]
     }
-  ]
+  ],
+  "people": {
+    "source": "https://boonchintan.weebly.com/people.html",
+    "postdocs": [
+      {
+        "name": "Dr. Muhammad Asyraf Mohd Amnan",
+        "role": "Postdoctoral Fellow · PhD alumnus",
+        "description": "Plant molecular biology, proteomics, crop stress resilience and agricultural biostimulants.",
+        "photo": {
+          "src": "assets/people/asyraf.webp",
+          "w": 820,
+          "h": 761,
+          "alt": "Portrait of Dr Muhammad Asyraf Mohd Amnan"
+        },
+        "photo_credit": "https://cebar.um.edu.my/meet-our-team",
+        "profile_url": "https://cebar.um.edu.my/meet-our-team"
+      },
+      {
+        "name": "Dr. Wong Ru Shen",
+        "role": "Postdoctoral Fellow",
+        "description": "Molecular cloning, recombinant protein expression, bioprocess optimisation, and protein purification and characterisation.",
+        "photo": {
+          "src": "assets/people/wong-ru-shen.webp",
+          "w": 616,
+          "h": 820,
+          "alt": "Portrait of Dr Wong Ru Shen"
+        },
+        "photo_credit": "User-provided photograph; background recoloured using image editing",
+        "crop": "wong-portrait"
+      }
+    ],
+    "featured_alumni": [
+      {
+        "name": "Dr. Yvonne Liew Jing Mei",
+        "role": "PhD graduate",
+        "description": "Senior Lecturer, Faculty of Pharmacy, Universiti Malaya",
+        "photo": {
+          "src": "assets/people/yvonne-liew.webp",
+          "w": 689,
+          "h": 820,
+          "alt": "Portrait of Dr Yvonne Liew Jing Mei"
+        },
+        "photo_credit": "User-provided photograph; frame removed using image editing",
+        "profile_url": "https://umexpert.um.edu.my/yvonneljm.html"
+      },
+      {
+        "name": "Dr. Lau Su Ee",
+        "role": "PhD graduate",
+        "description": "Research Officer, Universiti Malaya · Executive Director, UM Agroforestry",
+        "photo": {
+          "src": "assets/people/lau-su-ee.webp",
+          "w": 804,
+          "h": 820,
+          "alt": "Portrait of Dr Lau Su Ee"
+        },
+        "photo_credit": "https://cebar.um.edu.my/meet-our-team",
+        "profile_url": "https://umexpert.um.edu.my/suee.html"
+      },
+      {
+        "name": "Dr. Teoh Ee Yang",
+        "role": "PhD graduate",
+        "description": "",
+        "photo": {
+          "src": "assets/people/teoh-ee-yang.webp",
+          "w": 732,
+          "h": 820,
+          "alt": "Portrait of Dr Teoh Ee Yang"
+        },
+        "photo_credit": "User-provided photograph",
+        "profile_url": "https://my.linkedin.com/in/ee-yang-teoh-58ab29133"
+      },
+      {
+        "name": "Dr. Dharane Kethiravan",
+        "role": "PhD graduate",
+        "description": "",
+        "photo": {
+          "src": "assets/people/dharane-kethiravan.webp",
+          "w": 200,
+          "h": 200,
+          "alt": "Portrait of Dr Dharane Kethiravan"
+        },
+        "photo_credit": "User-provided photograph",
+        "profile_url": "https://www.linkedin.com/in/dharane-kethiravan-b43346211/",
+        "crop": "dharane-portrait"
+      }
+    ],
+    "students": [
+      {
+        "name": "Yvonne Liew Jing Mei",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Lau Su Ee",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Norhafizah Sidek",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Teoh Ee Yang",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Muhammad Asyraf Mohd Amnan",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Sheueni Ong",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Dharane Kethiravan",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Imène Tatar",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Deson Voon Yu Heng",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "BeiBei Chen",
+        "degree": "PhD",
+        "status": "Graduated"
+      },
+      {
+        "name": "Nurul Huda binti Alwakil",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Nur Atiqah binti Khirul Anuar",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Nur Fasihah Mohamad Fadhili",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Umar Bashir",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Afifatul Achyar Asykaruddin",
+        "degree": "PhD",
+        "status": "Current student"
+      },
+      {
+        "name": "Nur Zawani Bt Nordin",
+        "degree": "Master’s",
+        "status": "Previously listed candidate",
+        "historical_note": "Thesis previously submitted"
+      },
+      {
+        "name": "Leh Lin San",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "Karlson Chou Khai Soong",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "Alicia Ng Jia Huey",
+        "degree": "Master’s",
+        "status": "Previously listed candidate",
+        "historical_note": "Thesis previously submitted"
+      },
+      {
+        "name": "Yuanzhi Zhu",
+        "degree": "Master’s",
+        "status": "Previously listed candidate"
+      },
+      {
+        "name": "Cheang Wey Kean",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "Nur Aishah Wanni binti Anaik Ali",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "Hina Akram",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "YingXuan Luo",
+        "degree": "Master’s",
+        "status": "Previously listed candidate"
+      },
+      {
+        "name": "Ahmad Zuhairi bin Abdul Malek",
+        "degree": "Master’s",
+        "status": "Graduated"
+      },
+      {
+        "name": "Suffi Nurul Husna binti Suffi an",
+        "degree": "Master’s",
+        "status": "Graduated"
+      }
+    ],
+    "interns": [
+      {
+        "name": "Nur Aqilah Farhana",
+        "affiliation": "UNISZA"
+      },
+      {
+        "name": "Ameeratul Maryam ZK",
+        "affiliation": "UNIMAS"
+      },
+      {
+        "name": "Siti Najiha",
+        "affiliation": "UKM"
+      },
+      {
+        "name": "Nur Husna Syamimi",
+        "affiliation": "UNIMAS"
+      },
+      {
+        "name": "Jan Terbrack",
+        "affiliation": "Germany"
+      },
+      {
+        "name": "Nadja Nolte",
+        "affiliation": "Germany"
+      },
+      {
+        "name": "Charles Goh Pei Chung",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Azraai Danial",
+        "affiliation": "IMU"
+      },
+      {
+        "name": "Ameeratul Maryam",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Amylia",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Low Kah Wah",
+        "affiliation": "UNIMAS"
+      },
+      {
+        "name": "Nur Aliah Husnah",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Syafi Alia",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Siti Noryazwani binti Md Noh",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Nurin Syahmina",
+        "affiliation": "UM"
+      },
+      {
+        "name": "Lucas Wei Tze Lim",
+        "affiliation": "USM"
+      },
+      {
+        "name": "Colin Chan",
+        "affiliation": "UCSI University"
+      },
+      {
+        "name": "Abrar Ahmad",
+        "affiliation": "Pakistan"
+      }
+    ],
+    "group_photos": [
+      {
+        "src": "assets/people/lab-group-1.webp",
+        "w": 1280,
+        "h": 960,
+        "alt": "Dr Tan Boon Chin and students smiling together for a group photograph"
+      },
+      {
+        "src": "assets/people/lab-group-2.webp",
+        "w": 1067,
+        "h": 800,
+        "alt": "Dr Tan Boon Chin and students posing together indoors"
+      },
+      {
+        "src": "assets/people/lab-group-3.webp",
+        "w": 1067,
+        "h": 800,
+        "alt": "Lab members sharing a meal together"
+      },
+      {
+        "src": "assets/people/lab-group-4.webp",
+        "w": 1008,
+        "h": 756,
+        "alt": "Group photograph of Dr Tan Boon Chin and students during a lab gathering"
+      },
+      {
+        "src": "assets/people/lab-group-5.webp",
+        "w": 1080,
+        "h": 810,
+        "alt": "Dr Tan Boon Chin and students enjoying a meal at a lab gathering"
+      }
+    ]
+  }
 }
