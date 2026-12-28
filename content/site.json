@@ -1738,6 +1738,32 @@
         "photo_credit": "User-provided photograph",
         "profile_url": "https://www.linkedin.com/in/dharane-kethiravan-b43346211/",
         "crop": "dharane-portrait"
+      },
+      {
+        "name": "Dr. Sheueni Ong",
+        "role": "PhD graduate",
+        "description": "",
+        "photo": {
+          "src": "assets/people/sheueni-ong.webp",
+          "w": 144,
+          "h": 154,
+          "alt": "Portrait of Dr Sheueni Ong"
+        },
+        "photo_credit": "User-provided archival team photograph; extracted from the original collage without altering facial features",
+        "crop": "archival-portrait"
+      },
+      {
+        "name": "Dr. Norhafizah Sidek",
+        "role": "PhD graduate",
+        "description": "",
+        "photo": {
+          "src": "assets/people/norhafizah-sidek.webp",
+          "w": 134,
+          "h": 156,
+          "alt": "Portrait of Dr Norhafizah Sidek"
+        },
+        "photo_credit": "User-provided archival team photograph; extracted from the original collage without altering facial features",
+        "crop": "archival-portrait"
       }
     ],
     "students": [
