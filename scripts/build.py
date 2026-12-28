@@ -129,7 +129,9 @@ def team_content(current):
     photos=people_section("gallery","Lab group photos","",gallery,True)
     students=data["students"]
     phd=people_section("phd","PhD students","",grid([dict(name=m["name"],role="PhD",description="Active student") for m in students if m["degree"]=="PhD" and m["status"]=="Current student"]),True)
-    masters=people_section("masters","Master’s supervision","Formerly listed Master’s candidates. Current enrolment is not specified.",grid([dict(name=m["name"],role="Master’s",description=m.get("historical_note","Previously listed candidate")) for m in students if m["degree"]=="Master’s" and m["status"]!="Graduated"]))
+    master_current=[dict(name=m["name"],role="Master’s",description="Active student") for m in students if m["degree"]=="Master’s" and m["status"]=="Current student"]
+    master_previous=[dict(name=m["name"],role="Master’s",description=m.get("historical_note","Previously listed candidate")) for m in students if m["degree"]=="Master’s" and m["status"] not in ("Current student","Graduated")]
+    masters=people_section("masters","Master’s supervision","Current and previously listed Master’s candidates.",grid(master_current+master_previous))
     featured_names={m["name"].removeprefix("Dr. ") for m in data["featured_alumni"]}
     postdoc_alumni={m["name"].removeprefix("Dr. ") for m in data["postdocs"] if "alumnus" in m["role"]}
     other_phd=[(m["name"],"PhD · Graduated") for m in students if m["degree"]=="PhD" and m["status"]=="Graduated" and m["name"] not in featured_names|postdoc_alumni]
