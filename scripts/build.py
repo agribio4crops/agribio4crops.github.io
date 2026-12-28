@@ -128,7 +128,7 @@ def team_content(current):
     gallery='<div class="group-gallery">'+''.join(f'<figure class="group-photo{" featured-group" if i==0 else ""}">{picture(m["src"],m["alt"],m["w"],m["h"],current)}</figure>' for i,m in enumerate(data["group_photos"]))+'</div>'
     photos=people_section("gallery","Lab group photos","",gallery,True)
     students=data["students"]
-    phd=people_section("phd","PhD students","",grid([dict(name=m["name"],role="PhD",description="Active student") for m in students if m["degree"]=="PhD" and m["status"]=="Current student"]),True)
+    phd=people_section("phd","PhD students","",grid([dict(name=m["name"],role="PhD",description="Active student"+(" · Registered at "+m["institution"] if m.get("institution") else "")) for m in students if m["degree"]=="PhD" and m["status"]=="Current student"]),True)
     master_current=[dict(name=m["name"],role="Master’s",description="Active student") for m in students if m["degree"]=="Master’s" and m["status"]=="Current student"]
     master_previous=[dict(name=m["name"],role="Master’s",description=m.get("historical_note","Previously listed candidate")) for m in students if m["degree"]=="Master’s" and m["status"] not in ("Current student","Graduated")]
     masters=people_section("masters","Master’s supervision","Current and previously listed Master’s candidates.",grid(master_current+master_previous))
