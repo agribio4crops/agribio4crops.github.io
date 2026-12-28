@@ -1744,26 +1744,24 @@
         "role": "PhD graduate",
         "description": "",
         "photo": {
-          "src": "assets/people/sheueni-ong.webp",
+          "src": "assets/people/sheueni-ong-rect.webp",
           "w": 144,
-          "h": 154,
+          "h": 126,
           "alt": "Portrait of Dr Sheueni Ong"
         },
-        "photo_credit": "User-provided archival team photograph; extracted from the original collage without altering facial features",
-        "crop": "archival-portrait"
+        "photo_credit": "User-provided archival team photograph; rectangular crop, only missing background corners extended from neighbouring pixels; facial pixels unchanged"
       },
       {
         "name": "Dr. Norhafizah Sidek",
         "role": "PhD graduate",
         "description": "",
         "photo": {
-          "src": "assets/people/norhafizah-sidek.webp",
+          "src": "assets/people/norhafizah-sidek-rect.webp",
           "w": 134,
-          "h": 156,
+          "h": 117,
           "alt": "Portrait of Dr Norhafizah Sidek"
         },
-        "photo_credit": "User-provided archival team photograph; extracted from the original collage without altering facial features",
-        "crop": "archival-portrait"
+        "photo_credit": "User-provided archival team photograph; rectangular crop, only missing background corners extended from neighbouring pixels; facial pixels unchanged"
       }
     ],
     "students": [
