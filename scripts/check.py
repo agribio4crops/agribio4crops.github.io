@@ -28,7 +28,7 @@ for f in pages:
     p=Parser();p.feed(f.read_text());assert p.h1==1,(f,'h1',p.h1)
     assert len(p.ids)==len(set(p.ids)),(f,'duplicate IDs')
     canonical=next(a['href'] for t,a in p.tags if t=='link' and a.get('rel')=='canonical')
-    assert canonical.startswith(BASE+'/'),(f,canonical)
+    assert canonical==BASE+'/'+f.relative_to(DIST).as_posix().removesuffix('index.html'),(f,canonical)
     canonicals.add(canonical)
     desc=next(a['content'] for t,a in p.tags if t=='meta' and a.get('name')=='description')
     assert desc not in seen_desc,(f,'duplicate description')
@@ -38,13 +38,24 @@ for f in pages:
     seen_titles.add(title)
     data=json.loads(p.json_data)
     assert any(x['@type']=='Person' for x in data['@graph']),f
+    for tag,attrs in p.tags:
+        if tag=='a' and 'href' in attrs and not urlparse(attrs['href']).scheme:
+            assert not urlparse(attrs['href']).path.endswith('index.html'),(f,attrs['href'])
+        if tag=='img':assert attrs.get('alt') and attrs.get('width') and attrs.get('height'),(f,attrs)
+    if canonical==BASE+'/about/':
+        profile=next(x for x in data['@graph'] if x['@type']=='ProfilePage')
+        assert profile['mainEntity']['@id']==next(x['@id'] for x in data['@graph'] if x['@type']=='Person')
     for u in p.urls:
         up=urlparse(u)
         if up.scheme or up.netloc:continue
         target=(f.parent/unquote(up.path)).resolve() if up.path else f
         if target.is_dir():target=target/'index.html'
         assert target.exists(),(f,u,target)
-        if up.fragment and target==f:assert up.fragment in p.ids,(f,u)
+        if up.fragment:
+            other=p
+            if target!=f:
+                other=Parser();other.feed(target.read_text())
+            assert up.fragment in other.ids,(f,u)
 sitemap=ET.parse(DIST/'sitemap.xml')
 locs={x.text for x in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 assert locs==canonicals

@@ -51,6 +51,14 @@
         "legacy-22",
         "legacy-24",
         "legacy-35"
+      ],
+      "seo_heading": "Plant stress biology and crop resilience",
+      "seo_title": "Plant stress biology & crop resilience",
+      "seo_description": "Research on drought, heat and flooding responses, stress-responsive genes and crop resilience in tropical plants at Universiti Malaya.",
+      "context": "How do tropical crops respond to water deficit and recover after stress? Which gene regulatory networks and physiological changes accompany stress tolerance? Studies of banana, pandan and purslane help frame these questions, linking molecular responses with crop performance.",
+      "related": [
+        "plant-microbe-interactions",
+        "crop-genetic-improvement"
       ]
     },
     {
@@ -67,6 +75,14 @@
         "brmyb2",
         "legacy-14",
         "legacy-30"
+      ],
+      "seo_heading": "Crop genetic improvement and CRISPR genome editing",
+      "seo_title": "Crop genetic improvement & CRISPR",
+      "seo_description": "Research on plant gene function, genetic transformation, tissue culture and CRISPR-based approaches for tropical crop improvement at Universiti Malaya.",
+      "context": "How can functional evidence about plant genes guide crop biotechnology? Plant tissue culture, transformation and gene regulation provide complementary approaches for testing candidate genes and exploring traits. These methods support investigation of gene function and its relationship to crop traits.",
+      "related": [
+        "plant-stress-biology",
+        "plant-bioproducts"
       ]
     },
     {
@@ -82,6 +98,14 @@
       "pubs": [
         "expression",
         "legacy-41"
+      ],
+      "seo_heading": "Plant molecular farming and plant-made biologics",
+      "seo_title": "Plant molecular farming & plant-made biologics",
+      "seo_description": "Plant molecular farming research in Malaysia: tobacco expression platforms, recombinant proteins and plant-made pharmaceutical biologics at AgriBio4Crops.",
+      "context": "How can plants serve as expression systems for valuable recombinant proteins? The tobacco-based research direction connects plant expression technology with questions of production and practical translation. Development and scale-up require appropriate validation of the resulting recombinant products.",
+      "related": [
+        "crop-genetic-improvement",
+        "plant-bioproducts"
       ]
     },
     {
@@ -98,6 +122,14 @@
         "biostimulants",
         "legacy-2",
         "legacy-25"
+      ],
+      "seo_heading": "Plant–microbe interactions and biological biostimulants",
+      "seo_title": "Plant–microbe interactions & biostimulants",
+      "seo_description": "Research on beneficial plant-associated microorganisms, microbial biostimulants and physiological and molecular responses to environmental stress.",
+      "context": "How do beneficial microorganisms influence plant responses to abiotic stress? The research connects plant-associated microbes and biostimulants with physiological, biochemical and molecular assessment. Responses may differ by plant, microbial strain and growing conditions.",
+      "related": [
+        "plant-stress-biology",
+        "plant-bioproducts"
       ]
     },
     {
@@ -115,6 +147,14 @@
         "portulaca",
         "legacy-21",
         "legacy-39"
+      ],
+      "seo_heading": "Plant tissue culture, specialised metabolism and bioproducts",
+      "seo_title": "Plant tissue culture & specialised metabolism",
+      "seo_description": "Research on plant tissue culture, specialised metabolites, transcriptional regulation and metabolic engineering for plant-derived bioproducts.",
+      "context": "How can gene regulation and tissue culture help us understand plant specialised metabolism? Research on transcription factors and bioactive compounds connects molecular mechanisms to approaches for producing plant-derived metabolites. Potential applications depend on experimental validation.",
+      "related": [
+        "crop-genetic-improvement",
+        "plant-molecular-farming"
       ]
     }
   ],
